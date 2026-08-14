@@ -8,7 +8,7 @@ scripture: "Lukas 22,54-62; Epheser 2,1-10"
 summary: "Ich sitze am Lagerfeuer und starre in die Glut. Meine Gedanken verlieren sich im Tanz der Flammen, werden tief und existentiell: Was, wenn ich Petrus bin? Ein Versager, ein Verräter am Glauben, eine Enttäuschung?"
 source: pfarrplaner
 source_id: "184@www.pfarrplaner.de"
-cover: cover.jpg
+cover: tanz-der-flammen.jpg
 cover_alt: "Titelbild zur Predigt \"Tanz der Flammen\"."
 legacy_id: 184
 events:
